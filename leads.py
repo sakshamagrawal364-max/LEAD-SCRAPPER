@@ -64,6 +64,7 @@ CATEGORIES: dict[str, list[tuple[str, str]]] = {
     ],
     # Coaches are sparse in OSM because many work online; these tags catch
     # tutoring/test-prep and training businesses with a physical location.
+    "roofing": [("craft", "roofer"), ("shop", "roofing")],
     "coaching": [
         ("amenity", "prep_school"),
         ("amenity", "training"),

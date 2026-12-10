@@ -8,3 +8,4 @@ run_*.log
 new_leads*.csv
 roof_*.csv
 *_leads_*.csv
+roof*.csv
